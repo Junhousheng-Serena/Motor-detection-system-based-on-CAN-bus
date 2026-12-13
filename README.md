@@ -1,4 +1,7 @@
 # 基于 CAN 总线的电机检测与控制
+
+**STM32F103 与 STM32H743 已完成双板 CAN 联调。**
+
 供电板原理图：
 <img width="2362" height="1672" alt="SCH_Schematic1_1-P1_2026-10-23" src="https://github.com/user-attachments/assets/3f5f8c49-10c7-4f6f-aaa8-d2c4520b08fb" />
 
@@ -31,8 +34,8 @@ CLion 中分别打开 `f103` 或 `h743` 文件夹；CubeMX 分别打开 `f103/co
 
 详细说明：[F103 模块](f103/user/README.md)、[H743 模块](h743/User/README.md)、[CAN 协议](docs/CAN_PROTOCOL.md)。
 
+## 验证进度
 
-
-## 主机测试
+两端固件已完成编译，主机测试已通过。复测步骤见 [CAN 协议验证说明](docs/CAN_PROTOCOL.md#验证)。
 
 160 mA 和 60℃ 为当前实验保护阈值，尚需结合实际采样标定及电机启动过程验证。

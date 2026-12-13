@@ -52,4 +52,5 @@ python ../tests/communication/run_tests.py --target h743
 
 原本地工程保留在 `D:\CLionproject\RTOS\260920_complete\260920_completeh743`；
 其中的 `build/before_can_integration` 为接入前备份，未上传到仓库。
-代码编译和主机测试已通过，尚未烧录或进行双板总线实测。
+
+代码编译和主机测试已通过。STM32F103 与 STM32H743 已完成双板 CAN 联调。
